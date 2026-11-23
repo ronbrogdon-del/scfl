@@ -106,23 +106,6 @@
     .deliver-item h3 { margin: 0 0 8px; font-size: 16px; }
     .deliver-item p { margin: 0; color: #c5d6ec; font-size: 13px; }
     .caveat { margin-top: 22px; color: #c5d6ec; font-size: 12px; max-width: 880px; }
-    .pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 28px; }
-    .price-card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; }
-    .price-card.featured { border-top: 4px solid var(--green); }
-    .price-label { color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-    .price-card h3 { margin: 8px 0 4px; font-size: 22px; letter-spacing: -.03em; }
-    .price { font-size: 28px; font-weight: 750; letter-spacing: -.04em; color: var(--green-dark); margin: 4px 0 12px; }
-    .price-card ul { margin: 0 0 14px; padding-left: 18px; color: var(--muted); font-size: 14px; }
-    .price-card ul li { margin-bottom: 4px; }
-    .price-purpose { margin-top: auto; padding-top: 12px; border-top: 1px solid #eef1f5; font-size: 13px; color: var(--muted); }
-    .pricing-note { margin-top: 22px; padding: 16px 18px; background: var(--mint); border-radius: 8px; font-size: 13px; color: var(--green-dark); }
-    .rules { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .rule { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
-    .rule strong { display: block; margin-bottom: 4px; }
-    .illustrative { margin-top: 32px; background: #eef2f7; border-radius: 12px; padding: 22px 24px; }
-    .illustrative table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 10px; }
-    .illustrative td { padding: 6px 0; border-bottom: 1px solid #e0e0e0; }
-    .illustrative td:last-child { text-align: right; font-weight: 650; }
     .cta { padding: 72px 0; }
     .cta-panel { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 38px; background: white; border: 1px solid var(--line); border-radius: 14px; }
     .cta-panel h2 { margin-top: 0; font-size: clamp(27px, 4vw, 38px); }
@@ -136,7 +119,7 @@
       .navlinks a:not(.contact) { display: none; }
       .hero { padding: 65px 0 58px; }
       section { padding: 56px 0; }
-      .principles, .lines-grid, .deliver-grid, .how-grid, .pricing-grid, .rules { grid-template-columns: 1fr; }
+      .principles, .lines-grid, .deliver-grid, .how-grid { grid-template-columns: 1fr; }
       .how-grid { gap: 24px; }
       .line-card { min-height: 260px; padding: 23px; }
       .cta-panel { display: block; padding: 27px; }
@@ -155,7 +138,6 @@
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#approach">Approach</a>
         <a href="#prototype-lines">Prototype lines</a>
-        <a href="#pricing">Pricing architecture</a>
         <a href="#deliverables">Deliverables</a>
         <a class="contact" href="mailto:measurement@coherencemanagement.org?subject=SCFL%20MaaS%20inquiry">Discuss a scan ↗</a>
       </nav>
@@ -298,90 +280,6 @@
           <article class="deliver-item"><h3>Next-step recommendation</h3><p>A reasoned choice to stop, refine the build, expand the assessment, or consider repeat measurement.</p></article>
         </div>
         <p class="caveat">SCFL is positioned here as a means of characterizing relational structure and state. Predictive performance, portability between domains, and operational decision value must be assessed for the specific application; they are not assumed by the availability of a prototype.</p>
-      </div>
-    </section>
-
-    <section id="pricing">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">Proposed pricing architecture</div>
-          <h2>Price the measurement, not the promise.</h2>
-          <p>These are recommended initial list prices to test, not verified market rates or established willingness to pay. The first engagement is a bounded measurement using existing data—not a major consulting project or capital investment.</p>
-        </div>
-
-        <div class="pricing-grid">
-          <article class="price-card featured">
-            <div class="price-label">Entry offer</div>
-            <h3>Prototype Measurement Sprint</h3>
-            <div class="price">$5,000–$7,500</div>
-            <ul>
-              <li>One defined problem or system</li>
-              <li>Existing data, subject to suitability</li>
-              <li>Findings, visualizations, limitations, and a readout</li>
-              <li>No new instrumentation assumed</li>
-            </ul>
-            <div class="price-purpose"><strong>Purpose:</strong> Establish whether SCFL produces useful, interpretable measurements in the client’s context.</div>
-          </article>
-          <article class="price-card">
-            <div class="price-label">Core engagement</div>
-            <h3>Domain Prototype Build</h3>
-            <div class="price">$15,000–$30,000</div>
-            <ul>
-              <li>Defined data mapping and measurement protocol</li>
-              <li>Domain-specific analysis</li>
-              <li>Documented assumptions and limitations</li>
-              <li>Reusable prototype and technical report</li>
-            </ul>
-            <div class="price-purpose"><strong>Purpose:</strong> Turn a promising initial measurement into a repeatable domain capability.</div>
-          </article>
-          <article class="price-card">
-            <div class="price-label">Recurring revenue</div>
-            <h3>Ongoing Measurement Service</h3>
-            <div class="price">$3,000–$8,000/mo</div>
-            <ul>
-              <li>Recurring coherence measurements</li>
-              <li>Drift and change characterization</li>
-              <li>Periodic interpretation and reporting</li>
-              <li>Defined scope and support limits</li>
-            </ul>
-            <div class="price-purpose"><strong>Purpose:</strong> Establish recurring revenue after the initial measurement demonstrates sufficient value.</div>
-          </article>
-          <article class="price-card">
-            <div class="price-label">Channel / enterprise</div>
-            <h3>Partner & Enterprise Licensing</h3>
-            <div class="price">$25,000–$75,000+</div>
-            <ul>
-              <li>Defined usage and deployment rights</li>
-              <li>Training and implementation support as agreed</li>
-              <li>Annual license or minimum commitment</li>
-              <li>Optional customization and revenue sharing</li>
-            </ul>
-            <div class="price-purpose"><strong>Purpose:</strong> Scale distribution without requiring every engagement to be delivered personally.</div>
-          </article>
-        </div>
-
-        <div class="pricing-note">
-          <strong>These are four different products, not four price points for the same deliverable.</strong> An initial sprint should not expand into a larger engagement without an explicit scope change. Prices are proposed to validate, not proven market rates.
-        </div>
-
-        <div class="rules">
-          <div class="rule"><strong>Upfront deposit</strong>Example: 50% at signing, 50% at delivery. Protects runway and demonstrates buyer commitment.</div>
-          <div class="rule"><strong>Pilot credit</strong>Credit 50% of the initial pilot against a larger prototype build contracted within 60–90 days.</div>
-          <div class="rule"><strong>Keep the pilot small</strong>One system, one question, a defined data sample, and specific deliverables. Duration is not a universal promise.</div>
-          <div class="rule"><strong>Separate research from commercial</strong>A research sponsor receives defined research outputs and rights. A commercial buyer receives a defined measurement service.</div>
-        </div>
-
-        <div class="illustrative">
-          <div class="kicker">Illustrative first-year model</div>
-          <p style="margin:6px 0 0; color:var(--muted); font-size:14px;">Not a forecast. Assumes all engagements are won and delivered. Gross revenue before costs.</p>
-          <table>
-            <tr><td>6 pilots at $7,500</td><td>$45,000</td></tr>
-            <tr><td>2 prototype builds at $20,000</td><td>$40,000</td></tr>
-            <tr><td>2 service agreements at $4,000/mo for 6 months</td><td>$48,000</td></tr>
-            <tr><td><strong>Illustrative revenue</strong></td><td><strong>$133,000</strong></td></tr>
-          </table>
-          <p style="margin:12px 0 0; font-size:12px; color:var(--muted);">Investors need to see the intended economics and how they will be tested—not a claim that the pricing is already validated. The first commercial objective is one credible paying engagement that establishes what the market will bear.</p>
-        </div>
       </div>
     </section>
 
