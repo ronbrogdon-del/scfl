@@ -1,1 +1,292 @@
-PLACEHOLDER_TO_REPLACE
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cases – SCFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+
+  /* Reconstruction-specific styles */
+  .label-chip {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--accent);
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    padding: 2px 10px;
+    margin-bottom: 1.1rem;
+  }
+  .case-header { margin-bottom: 2.5rem; }
+  .case-header h1 {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 700;
+    line-height: 1.2;
+    text-wrap: balance;
+    margin-bottom: 0.6rem;
+  }
+  .case-header .subtitle {
+    font-size: 1.05rem;
+    color: var(--muted);
+    line-height: 1.5;
+    max-width: 62ch;
+  }
+  .case-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .case-meta span { display: flex; align-items: center; gap: 0.4rem; }
+
+  .verdict {
+    background: #ffebee;
+    border: 1.5px solid #b71c1c;
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .verdict-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
+  .verdict-text { font-size: 0.95rem; line-height: 1.5; }
+  .verdict-text strong { color: #b71c1c; display: block; margin-bottom: 0.2rem; font-size: 1rem; }
+
+  section { margin-bottom: 2.5rem; }
+  h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary);
+    color: var(--text);
+  }
+
+  .timeline { display: flex; flex-direction: column; gap: 0; position: relative; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 84px;
+    top: 0; bottom: 0;
+    width: 2px;
+    background: var(--line);
+  }
+  .tl-item {
+    display: grid;
+    grid-template-columns: 84px 1fr;
+    gap: 1.2rem;
+    position: relative;
+    padding-bottom: 1.6rem;
+  }
+  .tl-date {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: right;
+    padding-top: 0.15rem;
+  }
+  .tl-dot {
+    position: absolute;
+    left: 76px;
+    top: 0.3rem;
+    width: 16px;
+    height: 16px;
+    background: var(--primary);
+    border: 3px solid #fff;
+    border-radius: 50%;
+    z-index: 1;
+  }
+  .tl-content h3 { font-size: 0.95rem; margin-bottom: 0.3rem; }
+  .tl-content p { font-size: 0.88rem; color: var(--muted); margin: 0; }
+
+  .scan-img {
+    width: 100%;
+    max-width: 720px;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    border: 1px solid var(--line);
+  }
+
+  .citation {
+    font-size: 0.8rem;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+    margin-top: 2rem;
+  }
+  .citation a { color: var(--primary); }
+
+  @media (max-width: 640px) {
+    .timeline::before { left: 60px; }
+    .tl-item { grid-template-columns: 60px 1fr; }
+    .tl-dot { left: 52px; }
+    .tl-date { font-size: 0.68rem; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">SCFL</a>
+      <nav class="nav">
+        <a href="index.html">Overview</a>
+        <a href="papers.html">Papers</a>
+        <a href="videos.html">Videos</a>
+        <a href="cases.html" class="active">Cases</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container narrow">
+        <p class="section-kicker">Structural Integrity Scans</p>
+        <h1>Cases</h1>
+        <p class="lede">Public reconstructions applying Standard Coherence Fidelity Layer (SCFL) precursor geometry to historical events. Each case reads the structural seams while conventional indicators remained stationary.</p>
+      </div>
+    </section>
+
+    <!-- Surfside / Champlain Towers South -->
+    <section class="section" style="background: var(--surface);">
+      <div class="container">
+        <div class="label-chip">Reconstruction</div>
+        <div class="case-header">
+          <h1>Champlain Towers South — Surfside</h1>
+          <p class="subtitle">Applying Standard Coherence Fidelity Layer (SCFL) precursor geometry retroactively to the June 24, 2021 partial collapse of Champlain Towers South in Surfside, Florida.</p>
+          <div class="case-meta">
+            <span>📍 Surfside, Florida</span>
+            <span>📅 Collapse: June 24, 2021</span>
+            <span>🏗️ Built: 1981 · 12 stories + penthouse</span>
+            <span>⚠️ Fatalities: 98</span>
+          </div>
+        </div>
+
+        <div class="verdict">
+          <div class="verdict-icon">⚠️</div>
+          <div class="verdict-text">
+            <strong>SCFL Verdict: Full Structural Rupture — Precursor Window Opened Years Earlier, Initiation ~Early June 2021</strong>
+            The SCFL framework reads a multi-year degradation of the pool-deck / garage slab-column connections (design understrength + construction deviations + added loads + corrosion) that crossed irreversibility in early June 2021. NIST technical findings (2026) place the initiation of punching-shear failure at two pool-deck slab-column connections weeks before the tower fell, while conventional occupancy and inspection signals remained stationary.
+          </div>
+        </div>
+
+        <img src="IMG_Surfside.jpeg" alt="Surfside timeline graphic" class="scan-img">
+
+        <section>
+          <h2>Timeline of Seam Degradation</h2>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-date">1981</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <h3>Construction completed</h3>
+                <p>Pool-deck slab-column connections built with design understrength and construction deviations relative to the original engineering drawings.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">1996–2018</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <h3>Progressive degradation</h3>
+                <p>Added loads (planters, pavers), corrosion of reinforcement, and water intrusion progressively reduced the remaining margin at the critical connections.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Early June 2021</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <h3>Initiation of punching-shear failure</h3>
+                <p>NIST places the start of punching-shear failure at two pool-deck slab-column connections. The precursor window was open; conventional indicators (occupancy, visual inspections) remained stationary.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">June 24, 2021</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <h3>Partial collapse</h3>
+                <p>The tower partially collapsed, resulting in 98 fatalities. The structural seam had already crossed irreversibility weeks earlier.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="citation">
+          <p><strong>Reconstruction Author:</strong> Ronald Brogdon, Team Leader — Upstream Coherence Measurement Stratum (UCMS)<br>
+          ORCID: <a href="https://orcid.org/0009-0009-0507-2971">https://orcid.org/0009-0009-0507-2971</a> · <a href="mailto:measurement@coherencemanagement.org">measurement@coherencemanagement.org</a></p>
+          <p style="margin-top:0.4rem;">This reconstruction applies the Standard Coherence Fidelity Layer (SCFL) retroactively to publicly available historical record. NIST technical findings (2026) informed the timing of initiation. No proprietary operator computations are disclosed herein.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enron -->
+    <section class="section">
+      <div class="container">
+        <div class="label-chip">Reconstruction</div>
+        <div class="case-header">
+          <h1>Enron Corporation</h1>
+          <p class="subtitle">Applying Standard Coherence Fidelity Layer (SCFL) precursor geometry retroactively to the December 2, 2001 collapse of Enron.</p>
+          <div class="case-meta">
+            <span>📍 Houston, Texas</span>
+            <span>📅 Collapse: December 2, 2001</span>
+            <span>💰 Peak market cap: ~$70 billion (Aug 2000)</span>
+            <span>🏭 Sector: Energy / Financial Trading</span>
+          </div>
+        </div>
+
+        <div class="verdict">
+          <div class="verdict-icon">⚠️</div>
+          <div class="verdict-text">
+            <strong>SCFL Verdict: Full Structural Rupture — Precursor Window Opened ~1997</strong>
+            The SCFL framework identifies a measurable precursor window beginning no later than 1997 when earnings restatement origins have been placed, and accelerating sharply through 1999–2000 as seam fractures across financial reporting, executive governance, and auditor coherence compounded.
+          </div>
+        </div>
+
+        <p style="margin-top:2rem;"><a href="enron.html" class="button primary">Full Enron reconstruction →</a></p>
+      </div>
+    </section>
+
+    <!-- 2023 Regional Banks -->
+    <section class="section" style="background: var(--surface);">
+      <div class="container">
+        <div class="label-chip">Reconstruction</div>
+        <div class="case-header">
+          <h1>2023 Regional Bank Failures</h1>
+          <p class="subtitle">Silicon Valley Bank · Signature Bank · First Republic Bank — three distinct institutions, three distinct seam profiles, one shared precursor geometry. Applying Standard Coherence Fidelity Layer (SCFL) analysis retroactively to the largest U.S. banking crisis since 2008.</p>
+        </div>
+
+        <div class="verdict">
+          <div class="verdict-icon">⚠️</div>
+          <div class="verdict-text">
+            <strong>SVB SCFL Verdict: Asset-Liability Seam — Precursor Window Opened 2020–2021</strong>
+            SVB's primary seam was measurable in its balance sheet structure from 2020 onward: a $21B bond portfolio locked at 1.79% average yield purchased when rates were near-zero, held against a deposit base serving venture-backed startups. Uninsured deposits exceeded 90%. The structural conditions for collapse were fully established years before any public signal appeared.
+          </div>
+        </div>
+
+        <p style="margin-top:2rem;"><a href="regional-banks-2023.html" class="button primary">Full regional banks reconstruction →</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Ronald L. Brogdon. All rights reserved.</p>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
